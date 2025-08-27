@@ -1,0 +1,30 @@
+.A
+{
+    width: 700px;
+    height: 500px;
+    border: 3px solid black;
+
+}
+.A>div
+{
+    width: 150px;
+    height: 150px;
+    background-color: brown;
+    color: white;
+    text-align: center;
+    font-family: monospace;
+    font-size: 16px;
+    text-transform: uppercase;
+    /* position: static; */
+   /* left: 400px;
+    top: 300px; */
+    /* position: absolute;
+    border-radius: 15px;
+    left: 150px;
+    top: 160px; */
+    position: relative;
+    left: 400px;
+    top: 300px  ;
+
+
+}

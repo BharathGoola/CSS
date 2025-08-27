@@ -1,0 +1,44 @@
+/* .A
+{
+    width: 180px;
+    height: 150px;
+    background-color: pink;
+    border-radius: 15px;
+}
+.B
+{
+    width: 180px;
+    height: 150px;
+    background-color: goldenrod;
+    border-radius: 15px;
+    visibility: hidden;
+}
+.C
+{
+    width: 180px;
+    height: 150px;
+    background-color: grey;
+    border-radius: 15px;
+} */
+.A
+{
+    width: 180px;
+    height: 150px;
+    background-color: pink;
+    border-radius: 15px;
+}
+.B
+{
+    width: 180px;
+    height: 150px;
+    background-color: goldenrod;
+    border-radius: 15px;
+    display: none;
+}
+.C
+{
+    width: 180px;
+    height: 150px;
+    background-color: grey;
+    border-radius: 15px;
+}

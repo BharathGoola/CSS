@@ -1,0 +1,12 @@
+.A
+{
+    width: 500px;
+    height: 300px;
+    background-color: crimson;
+    border: 3px solid black;
+    border-radius: 15px;
+    /* padding-left: 50px ;
+    padding-top: 150px;*/
+    /* padding: 100px; */
+    padding: 12px 10px 14px 16px ;
+}

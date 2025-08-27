@@ -1,0 +1,31 @@
+ul>li
+{
+    list-style: none;
+    /* display: inline; */
+    display: inline-block;
+}
+ul>li>a
+{
+    text-decoration: none;
+    color: white;
+}
+li
+{
+    width: 120px;
+    height: 28px;
+    background-color: brown;
+    color: white;
+    text-align: center;
+    border-radius: 50px;
+    border: 3px solid black;
+    font-family: monospace;
+    font-size: 17px;
+    text-transform: uppercase;
+    padding-top: 7px;
+    cursor: pointer;
+
+}
+li:hover
+{
+    background-color: black;
+}  

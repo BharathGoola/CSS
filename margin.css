@@ -1,0 +1,18 @@
+.A
+{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    border: 3px solid red;
+    border-radius: 15px;
+    font-family: monospace;
+    font-size: 20px;
+    text-transform: uppercase;
+    /* margin-left: 100px;
+    margin-top: 50px; */
+    /* margin: 50px; */
+    margin: 20px 15px 17px 13px ;
+
+}

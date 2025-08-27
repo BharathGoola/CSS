@@ -1,0 +1,14 @@
+.A
+{
+    background-color: black;
+    color: white;
+    display: flex;
+    /* flex-direction: row-reverse; */
+    /* flex-direction: row; */
+}
+.A>div
+{
+    background-color: crimson;
+    margin: 5px;
+    padding: 5px;
+}
